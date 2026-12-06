@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Persoenliches: Videos, Kommentare, eigene Daten, Modelle
+daten/
+videos/
+modelle/
+mein_tiktok/
+*.mp4
+*.webm
+.env
